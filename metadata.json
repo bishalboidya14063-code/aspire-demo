@@ -1,0 +1,5 @@
+{
+  "name": "Aspire Business Planning Services",
+  "description": "Professional business planning, financial projections, and SEO-driven consulting services in Toronto, Ontario.",
+  "requestFramePermissions": ["geolocation"]
+}
